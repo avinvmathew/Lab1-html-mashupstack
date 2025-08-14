@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML LAB QS 1</title>
+</head>
+<body>
+	<h2>FORM EXERCISE</h2>
+	<!-- <h2>1.</h2> -->
+	<form>
+
+		<fieldset>
+			<legend>Registration details</legend>
+
+			<label for="Emp_name">Name : &nbsp &nbsp &nbsp</label>
+			<input type="text", id="Emp_name", name="Emp_name", value="", placeholder="Enter Name", maxlength="25", required><br>
+
+			<label for="Emp_mail">Email : &nbsp &nbsp &nbsp</label>
+			<input type="email", id="Emp_mail", name="Emp_name", value="test@example.com", autofocus required><br>
+
+			<label for="Emp_pwd">Password : </label>
+			<input type="password", id="Emp_pwd", name="Emp_pwd", minlength="6" , required><br>
+
+			<label for="category">Category :&nbsp</label>
+			<select id="category", name="category" >
+				<option value="student">Student</option>
+				<option value="employee">Employee</option>
+				<option value="freelancer" selected>Freelancer</option>
+			</select><br>
+
+			<label for="event_date">Event date : </label>
+			<input type="date", id="event_date", name="event_date" required><br>
+
+			<input type="radio", id="ticket1", name="tickets", value="1">
+			<label for="ticket1">1 ticket</label>
+			<input type="radio", id="ticket2", name="tickets", value="2" checked>
+			<label for="ticket2">2 tickets</label>
+			<input type="radio", id="ticket3", name="tickets", value="3">
+			<label for="ticket3">3 tickets</label><br>
+
+			<input type="checkbox",id="onlinepay", name="onlinepay", value="yes" required>
+			<label for="onlinepay">Online payment</label><br>
+
+			<label for="notes">Notes</label>
+			<textarea id="notes", name="notes", rows="2", cols="35", placeholder="Your notes here...."></textarea><br><br>
+
+			<input type="submit", name="submit_button">
+
+
+		</fieldset>
+	</form>
+
+	
+</body>
+</html>
